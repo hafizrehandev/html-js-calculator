@@ -5,9 +5,6 @@ let equal = document.querySelector(".box9");
 let cross = document.querySelector(".cross");
 
 display.value = 0;
-// btns.forEach(b => {
-//     b.onclick = () => display.value += b.innerText;
-// });
 btns.forEach(b => {
     b.onclick = () => {
         if (display.value === "0") {
@@ -15,6 +12,8 @@ btns.forEach(b => {
         } else {
             display.value += b.innerText;
         }
+
+        console.log(display.value)
     };
 });
 
